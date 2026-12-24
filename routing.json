@@ -115,7 +115,8 @@
     "domain:img1.imgsmail.ru",
     "domain:rs.mail.ru",
     "domain:ad.mail.ru",
-    "domain:r3.mail.ru"
+    "domain:r3.mail.ru",
+    "domain:drgn23.casino"
   ],
   "BlockIp": [],
   "DomainStrategy": "IPIfNonMatch",
